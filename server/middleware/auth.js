@@ -1,7 +1,7 @@
 // This is the authentication API endpoints file. It handles:
 
-// User registration (create account)
-// Login (email + password)
+// User registration (create your account)
+// Login (email + password important)
 // Get current user profile
 // Update user profile
 
